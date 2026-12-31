@@ -240,7 +240,9 @@ section:not(.dark)+section.dark::after{border-radius:inherit}
 .o-stage.held{position:fixed;left:0;right:0;will-change:transform}
 .o-in{position:relative;height:100%}
 .o-top{position:absolute;left:var(--g);right:var(--g);top:var(--nav);bottom:calc(var(--ch) + 22px);display:flex;flex-direction:column;justify-content:center}
-.o-why{position:relative;width:min(100%,calc((100svh - var(--ch) - 270px)*2.5));transform-origin:0 0;will-change:transform,opacity}
+/* 「Why?」の幅は、画面の高さが低い時は、高さに合わせて狭くします。--ww がその幅です。狭くした時に左端へ寄らないように、「Why?」を真ん中に置き、その下の文と、最後の問いの文も、「W」の左端にそろえます。 */
+.o-stage{--ww:min(100%,calc((100svh - var(--ch) - 270px)*2.5))}.o-why,.o-say,.o-ans>*{margin-left:calc((100% - var(--ww))/2)}
+.o-why{position:relative;width:var(--ww);transform-origin:0 0;will-change:transform,opacity}
 .o-why svg{width:100%;height:auto;overflow:visible;fill:var(--o)}.gl .o-why svg{visibility:hidden}
 .o-why canvas{position:absolute;left:-9%;top:0;width:118%;height:auto;pointer-events:none}
 .o-say{margin-top:clamp(20px,2.4vw,42px);display:grid}.o-say>p{grid-area:1/1}
@@ -289,7 +291,7 @@ nav::before{content:"";position:absolute;inset:0 0 -28px;z-index:-1;pointer-even
 html:not(.ready) .o-why{opacity:0}
 /* プログラムが動くまでは、「Why?」の下の文だけが先に出ないようにします（プログラムを切っている人には、文を出したままにします） */
 @media(scripting:enabled){html:not(.ready) .o-lead{opacity:0}}
-@media(max-height:500px) and (orientation:landscape){.o-why{width:min(62%,calc((100svh - 170px)*2.5))}.o-say{margin-top:10px}.o-lead,.o-scene,.dark .o-lead,.dark .o-scene{font-size:14px}}
+@media(max-height:500px) and (orientation:landscape){.o-stage{--ww:min(62%,calc((100svh - 170px)*2.5))}.o-say{margin-top:10px}.o-lead,.o-scene,.dark .o-lead,.dark .o-scene{font-size:14px}}
 @media print{.o-feed{height:auto}.o-stage{position:static}}
 </style>
 </head>
