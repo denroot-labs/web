@@ -168,6 +168,8 @@ body.lang-ja .en { display: none; }
 .ftr-brand { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; color: var(--gray-86); }
 .ftr-copy { font-size: 11px; color: var(--gray-86); font-weight: 500; }
 .wm{height:0.78em;width:4.12em;flex:none;display:block;fill:currentColor;overflow:visible;}
+/* かっこの始まりが行の終わりに、「。）」の終わりのかっこが行の初めに来ないように、隣の1文字とつなげる。iPhone の Safari は、keep-all でも、そこで行を変えるため。 */
+.nb { white-space: nowrap; }
 </style>
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
@@ -213,7 +215,7 @@ body.lang-ja .en { display: none; }
       <p>The sources of the figures on this site, and how they were calculated, are set out in <a href="/#sources">Sources and calculations</a> on the top page.</p>
     </div>
     <div class="dsec-body ja">
-      <p>本サイトに<wbr>掲載している数字の<wbr>出典と<wbr>算出方法は、<wbr>トップページの<a href="/#sources">「出典と算出方法」</a>に<wbr>掲載しています。</p>
+      <p>本サイトに<wbr>掲載している数字の<wbr>出典と<wbr>算出方法は、<wbr>トップページの<a href="/#sources"><span class="nb">「出</span>典と算出方法」</a>に<wbr>掲載しています。</p>
     </div>
   </div>
 
@@ -226,7 +228,7 @@ body.lang-ja .en { display: none; }
       <p>This site mentions a comparison between social media and slot machines. It describes how the mechanisms are alike. It does not claim that using social media is an addictive disorder or any other illness.</p>
     </div>
     <div class="dsec-body ja">
-      <p>本サイトの SNS&nbsp;についての<wbr>記述は、<a href="/#sources">「出典と算出方法」</a>に<wbr>挙げた公開資料及び論文に<wbr>基づいています。</p>
+      <p>本サイトの SNS&nbsp;についての<wbr>記述は、<a href="/#sources"><span class="nb">「出</span>典と算出方法」</a>に<wbr>挙げた公開資料及び論文に<wbr>基づいています。</p>
       <p>denroot&nbsp;は、<wbr>Instagram、<wbr>TikTok、<wbr>X、<wbr>Meta&nbsp;その他本サイトに<wbr>記載している会社と<wbr>提携しておらず、<wbr>各社の<wbr>承認も<wbr>受けていません。<wbr>会社名及び製品名は、<wbr>各社の<wbr>商標です。</p>
       <p>本サイトには、<wbr>SNS&nbsp;の<wbr>仕組みを<wbr>スロットマシンにたとえた話を<wbr>載せています。<wbr>仕組みの<wbr>似ている点を<wbr>説明するもので、<wbr>SNS&nbsp;の<wbr>利用が<wbr>依存症その他の<wbr>病気に<wbr>当たると<wbr>主張するものではありません。</p>
     </div>
@@ -241,7 +243,7 @@ body.lang-ja .en { display: none; }
       <p><strong>Changes to features.</strong> The features described on this site may change.</p>
     </div>
     <div class="dsec-body ja">
-      <p><strong>医療のための<wbr>製品ではありません。</strong>denroot&nbsp;は、<wbr>ご自身がやりたいことに<wbr>取りかかるのを<wbr>支えるアプリです。<wbr>医療機器ではなく、<wbr>注意欠如多動症（ADHD）や<wbr>不安障害を<wbr>含む病気の<wbr>診断、<wbr>治療又は<wbr>予防を<wbr>目的としていません。<wbr>気になる症状がある方は、<wbr>医療の<wbr>専門家にご相談ください。</p>
+      <p><strong>医療のための<wbr>製品ではありません。</strong>denroot&nbsp;は、<wbr>ご自身がやりたいことに<wbr>取りかかるのを<wbr>支えるアプリです。<wbr>医療機器ではなく、<wbr>注意欠如多動症<span class="nb">（A</span>DHD）や<wbr>不安障害を<wbr>含む病気の<wbr>診断、<wbr>治療又は<wbr>予防を<wbr>目的としていません。<wbr>気になる症状がある方は、<wbr>医療の<wbr>専門家にご相談ください。</p>
       <p><strong>効果には<wbr>個人差があります。</strong>特定の<wbr>結果を<wbr>保証するものではありません。<wbr>denroot&nbsp;の<wbr>効果は、<wbr>臨床試験で<wbr>確かめたものではありません。</p>
       <p><strong>機能の<wbr>変更について。</strong>本サイトに<wbr>記載している機能は、<wbr>変更することがあります。</p>
     </div>
@@ -262,7 +264,7 @@ body.lang-ja .en { display: none; }
       <p><strong>助言ではないこと。</strong>本サイトの<wbr>内容は、<wbr>投資、<wbr>財務又は<wbr>事業についての<wbr>助言ではありません。</p>
       <p><strong>個人情報。</strong>個人情報の<wbr>取扱いは、<a href="/privacy/">プライバシーポリシー</a>に<wbr>定めます。</p>
       <p><strong>準拠法及び管轄。</strong><a href="/terms/">利用規約</a>の<wbr>第14条に<wbr>定めるとおりです。</p>
-      <p><strong>運営者。</strong>本サイトは、<wbr>Ryuu Oikawa（屋号：Denroot）が<wbr>運営しています。</p>
+      <p><strong>運営者。</strong>本サイトは、<wbr>Ryuu Oikawa<span class="nb">（屋</span>号：Denroot）が<wbr>運営しています。</p>
     </div>
   </div>
 
