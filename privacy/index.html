@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Denroot</title>
+<meta name="description" content="How Denroot handles personal data: what we collect, why, who processes it, cross-border transfers, and your rights.">
+<link rel="canonical" href="https://denroot.com/privacy/">
+<meta name="theme-color" content="#060810">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Denroot">
+<meta property="og:title" content="Privacy Policy — Denroot">
+<meta property="og:description" content="How Denroot handles personal data: what we collect, why, cross-border transfers, and your rights.">
+<meta property="og:url" content="https://denroot.com/privacy/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://denroot.com/og-image.png">
+<meta name="twitter:image" content="https://denroot.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy — Denroot">
+<meta name="twitter:description" content="How Denroot handles personal data: what we collect, why, cross-border transfers, and your rights.">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --black:   #000000;
+  --white:   #ffffff;
+  --gray-06: #f5f5f7;
+  --gray-12: #e8e8ed;
+  --gray-40: #6e6e73;
+  --gray-60: #48484a;
+  --gray-86: #1d1d1f;
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans JP', Meiryo, Arial, sans-serif;
+  --max:     760px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--gray-86);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased; min-height:100dvh; display:flex; flex-direction:column; }
+
+body.lang-en .ja { display: none; }
+body.lang-ja .en { display: none; }
+/* 日本語の文は、言葉の切れ目（<wbr>）・句読点・空白でだけ行を変える。語の途中で行を変えないため。 */
+.ja { word-break: keep-all; overflow-wrap: anywhere; }
+
+/* Header */
+.hdr {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  height: 54px;
+  background: rgba(255,255,255,0.94);
+  backdrop-filter: blur(16px);
+  border-bottom: 0.5px solid var(--gray-12);
+}
+.hdr-in {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo { font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: var(--gray-86); text-decoration: none; }
+.hdr-right { display: flex; align-items: center; gap: 12px; }
+.lang-sw { display: flex; border: 0.5px solid var(--gray-12); border-radius: 980px; overflow: hidden; background: var(--gray-06); }
+.lng-btn {
+  padding: 4px 12px; font-size: 11px; font-weight: 500;
+  border: none; background: transparent; color: var(--gray-40);
+  cursor: pointer; font-family: var(--font);
+}
+.lng-btn.on { background: var(--gray-86); color: #fff; }
+.back-link { font-size: 12px; color: var(--gray-40); text-decoration: none; }
+.back-link:hover { color: var(--gray-86); }
+
+/* Page */
+.page {
+  flex: 1 0 auto;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 96px 24px 80px;
+}
+
+/* Page header */
+.page-eyebrow {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.2em;
+  color: var(--gray-40); margin-bottom: 16px;
+}
+.page-title {
+  font-size: clamp(24px, 3.5vw, 36px); font-weight: 300;
+  letter-spacing: -0.02em; line-height: 1.25; color: var(--gray-86);
+  margin-bottom: 12px;
+}
+.page-date { font-size: 12px; color: var(--gray-40); margin-bottom: 56px; }
+
+/* Section */
+.dsec { margin-bottom: 52px; }
+.dsec-h {
+  font-size: 13px; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--gray-86);
+  margin-bottom: 20px; padding-bottom: 10px;
+  border-bottom: 0.5px solid var(--gray-12);
+}
+.dsec-body { font-size: 14px; font-weight: 300; color: var(--gray-60); line-height: 1.85; }
+.dsec-body p + p { margin-top: 14px; }
+.dsec-body strong { color: var(--gray-86); font-weight: 500; }
+.dsec-body a { color: var(--gray-86); }
+.dsec-body a:hover { opacity: 0.7; }
+
+/* Citation table */
+.cite-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 16px; }
+.cite-table th {
+  text-align: left; padding: 9px 14px;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--gray-40);
+  border-bottom: 1px solid var(--gray-12); background: var(--white);
+}
+.cite-table td {
+  padding: 13px 14px; border-bottom: 0.5px solid var(--gray-12);
+  font-weight: 300; color: var(--gray-60); vertical-align: top;
+  line-height: 1.55; background: var(--white);
+}
+.cite-table td:first-child { color: var(--gray-86); font-weight: 400; white-space: nowrap; }
+.cite-table td em { font-style: normal; color: var(--gray-40); font-size: 12px; display: block; margin-top: 3px; }
+
+/* Notice box */
+.notice {
+  padding: 20px 22px;
+  background: var(--gray-06);
+  border: 0.5px solid var(--gray-12);
+  border-left: 3px solid var(--gray-86);
+  border-radius: 4px;
+  font-size: 13px; font-weight: 300; color: var(--gray-60); line-height: 1.75;
+  margin-bottom: 52px;
+}
+.notice strong { color: var(--gray-86); font-weight: 500; }
+
+/* Footer */
+.ftr {
+  background: var(--white);
+  border-top: 0.5px solid var(--gray-12);
+  padding: 20px 24px;
+}
+.ftr-in {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; gap: 8px;
+}
+.ftr-brand { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; color: var(--gray-86); }
+.ftr-copy { font-size: 11px; color: var(--gray-86); font-weight: 500; }
+.wm{height:0.78em;width:4.12em;flex:none;display:block;fill:currentColor;overflow:visible;}
+</style>
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<style>
+/* Legal pages: readability. Dense blocks of statutory text are hard to read;
+   separate the items so each obligation stands on its own line. */
+.dsec-body p{margin:0 0 16px;}
+.dsec-body p:last-child{margin-bottom:0;}
+.lgl-list{list-style:none;padding:0;margin:0 0 16px;}
+.lgl-list li{padding:12px 0;border-bottom:0.5px solid var(--gray-12);line-height:1.85;}
+.lgl-list li:last-child{border-bottom:none;}
+.lgl-list li strong{display:block;margin-bottom:4px;color:var(--gray-86);font-weight:600;}
+.dsec{margin-bottom:56px;}
+</style>
+</head>
+<body class="lang-en">
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="/" class="logo" style="color:#16233F;font-size:17px;text-decoration:none;display:inline-flex;align-items:center;"><svg class="wm" viewBox="0 0 4146 785" role="img" aria-label="denroot" focusable="false"><path d="M338 -4Q260 -4 197.5 32.5Q135 69 98.5 132.0Q62 195 62 274Q62 353 95.5 415.5Q129 478 187.0 514.5Q245 551 318 551Q377 551 427.0 526.5Q477 502 511 460V730Q511 753 525.5 767.0Q540 781 562 781Q585 781 599.0 767.0Q613 753 613 730V274Q613 195 576.5 132.0Q540 69 478.0 32.5Q416 -4 338 -4ZM338 86Q389 86 429.0 110.5Q469 135 492.0 178.0Q515 221 515 274Q515 328 492.0 370.0Q469 412 429.0 436.5Q389 461 338 461Q288 461 247.5 436.5Q207 412 183.5 370.0Q160 328 160 274Q160 221 183.5 178.0Q207 135 247.5 110.5Q288 86 338 86Z M1050 -4Q967 -4 902.5 31.5Q838 67 801.5 129.5Q765 192 765 273Q765 355 799.5 417.5Q834 480 895.0 515.5Q956 551 1035 551Q1113 551 1169.0 516.5Q1225 482 1254.5 421.5Q1284 361 1284 282Q1284 263 1271.0 250.5Q1258 238 1238 238H835V318H1235L1194 290Q1193 340 1174.0 379.5Q1155 419 1120.0 442.0Q1085 465 1035 465Q978 465 937.5 440.0Q897 415 876.0 371.5Q855 328 855 273Q855 218 880.0 175.0Q905 132 949.0 107.0Q993 82 1050 82Q1081 82 1113.5 93.5Q1146 105 1166 120Q1181 131 1198.5 131.5Q1216 132 1229 121Q1246 106 1247.0 88.0Q1248 70 1231 57Q1197 30 1146.5 13.0Q1096 -4 1050 -4Z M1876 -1Q1854 -1 1839.5 13.5Q1825 28 1825 50V296Q1825 353 1804.0 389.0Q1783 425 1747.5 442.5Q1712 460 1666 460Q1624 460 1590.0 443.0Q1556 426 1536.0 397.5Q1516 369 1516 332H1453Q1453 395 1483.5 444.5Q1514 494 1567.0 523.0Q1620 552 1686 552Q1755 552 1809.5 522.5Q1864 493 1895.5 436.0Q1927 379 1927 296V50Q1927 28 1912.5 13.5Q1898 -1 1876 -1ZM1465 -1Q1443 -1 1428.5 13.5Q1414 28 1414 50V496Q1414 519 1428.5 533.0Q1443 547 1465 547Q1488 547 1502.0 533.0Q1516 519 1516 496V50Q1516 28 1502.0 13.5Q1488 -1 1465 -1Z M2145 342Q2145 402 2174.5 449.5Q2204 497 2254.0 525.0Q2304 553 2364 553Q2424 553 2453.5 533.5Q2483 514 2476 487Q2473 473 2464.5 465.5Q2456 458 2445.0 456.0Q2434 454 2421 457Q2357 470 2306.0 459.0Q2255 448 2225.5 418.0Q2196 388 2196 342ZM2146 0Q2122 0 2109.0 12.5Q2096 25 2096 50V497Q2096 521 2109.0 534.0Q2122 547 2146 547Q2171 547 2183.5 534.5Q2196 522 2196 497V50Q2196 26 2183.5 13.0Q2171 0 2146 0Z M2830 -4Q2749 -4 2687.0 31.5Q2625 67 2589.5 129.5Q2554 192 2554 273Q2554 355 2589.5 417.5Q2625 480 2687.0 515.5Q2749 551 2830 551Q2910 551 2972.0 515.5Q3034 480 3069.5 417.5Q3105 355 3105 273Q3105 192 3070.0 129.5Q3035 67 2973.0 31.5Q2911 -4 2830 -4ZM2830 86Q2882 86 2922.0 110.0Q2962 134 2984.5 176.0Q3007 218 3007 273Q3007 328 2984.5 370.5Q2962 413 2922.0 437.0Q2882 461 2830 461Q2778 461 2738.0 437.0Q2698 413 2675.0 370.5Q2652 328 2652 273Q2652 218 2675.0 176.0Q2698 134 2738.0 110.0Q2778 86 2830 86Z M3505 -4Q3424 -4 3362.0 31.5Q3300 67 3264.5 129.5Q3229 192 3229 273Q3229 355 3264.5 417.5Q3300 480 3362.0 515.5Q3424 551 3505 551Q3585 551 3647.0 515.5Q3709 480 3744.5 417.5Q3780 355 3780 273Q3780 192 3745.0 129.5Q3710 67 3648.0 31.5Q3586 -4 3505 -4ZM3505 86Q3557 86 3597.0 110.0Q3637 134 3659.5 176.0Q3682 218 3682 273Q3682 328 3659.5 370.5Q3637 413 3597.0 437.0Q3557 461 3505 461Q3453 461 3413.0 437.0Q3373 413 3350.0 370.5Q3327 328 3327 273Q3327 218 3350.0 176.0Q3373 134 3413.0 110.0Q3453 86 3505 86Z M4131 0Q4081 0 4041.0 25.5Q4001 51 3978.0 95.0Q3955 139 3955 194V671Q3955 693 3969.0 707.0Q3983 721 4005 721Q4027 721 4041.0 707.0Q4055 693 4055 671V194Q4055 154 4077.0 127.0Q4099 100 4131 100H4165Q4183 100 4195.5 86.0Q4208 72 4208 50Q4208 28 4191.5 14.0Q4175 0 4149 0ZM3909 441Q3888 441 3875.0 453.0Q3862 465 3862 483Q3862 503 3875.0 515.0Q3888 527 3909 527H4140Q4161 527 4174.0 515.0Q4187 503 4187 483Q4187 465 4174.0 453.0Q4161 441 4140 441Z" transform="translate(-62,781) scale(1,-1)" fill="currentColor"/></svg></a>
+    <div class="hdr-right">
+      <div class="lang-sw">
+        <button class="lng-btn on" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lng-btn"    id="btn-ja" onclick="setLang('ja')">JP</button>
+      </div>
+      <a href="/" class="back-link en">&larr; Back to site</a>
+      <a href="/" class="back-link ja">&larr; <wbr>サイトに<wbr>戻る</a>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+  <h1 class="page-title en">Privacy Policy</h1>
+  <h1 class="page-title ja">プライバシーポリシー</h1>
+
+  <p class="page-date en">Established: 11 July 2026 &middot; Last revised: 2 January 2027</p>
+  <p class="page-date ja">制定日：2026年7月11日　<wbr>最終改定日：2027年1月2日</p>
+
+  <div class="dsec">
+    <div class="dsec-body en">
+      <p>Denroot ("we") handles personal information in accordance with the Act on the Protection of Personal Information of Japan and other applicable laws, as set out in this Policy.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p>Denroot（以下「当方」⁠といいます。）⁠は、<wbr>個人情報の<wbr>保護に<wbr>関する法律その他の<wbr>関係法令を<wbr>遵守し、<wbr>以下のとおり個人情報を<wbr>取り扱います。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">1. Business operator</h2>
+    <h2 class="dsec-h ja">1. <wbr>事業者</h2>
+    <div class="dsec-body en">
+      <ul class="lgl-list">
+        <li><strong>Name</strong>Ryuu Oikawa (trade name: Denroot)</li>
+        <li><strong>Contact</strong><a href="mailto:contact@denroot.com">contact@denroot.com</a></li>
+        <li><strong>Address</strong>Disclosed without delay upon request.</li>
+      </ul>
+    </div>
+    <div class="dsec-body ja">
+      <ul class="lgl-list">
+        <li><strong>氏名</strong>Ryuu <wbr>Oikawa（屋号：Denroot）</li>
+        <li><strong>連絡先</strong><a href="mailto:contact@denroot.com">contact@denroot.com</a></li>
+        <li><strong>住所</strong>ご請求に<wbr>応じて<wbr>遅滞なく開示します。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">2. Personal information we acquire</h2>
+    <h2 class="dsec-h ja">2. 取得する個人情報</h2>
+    <div class="dsec-body en">
+      <ul class="lgl-list"><li><strong>Enquiries by email</strong>Your email address, the content of the enquiry and any other information you send us by email.</li></ul>
+      <p>What you enter in the denroot app, and the app&rsquo;s records, are stored on your device and are not sent to us. We do not acquire them (see Article 8).</p>
+    </div>
+    <div class="dsec-body ja">
+      <ul class="lgl-list"><li><strong>お問い合わせの<wbr>メール</strong>メールアドレス、<wbr>お問い合わせの<wbr>内容その他お客様が<wbr>メールでお送りになった情報</li></ul>
+      <p>アプリ「denroot」に<wbr>入力された内容及びアプリの<wbr>記録は、<wbr>お客様の<wbr>端末内に<wbr>保存され、<wbr>当方に<wbr>送信されません。<wbr>当方は、<wbr>これらを<wbr>取得しません（第8条）。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">3. Purposes of use</h2>
+    <h2 class="dsec-h ja">3. <wbr>利用目的</h2>
+    <div class="dsec-body en">
+      <ul class="lgl-list">
+        <li>To respond to enquiries.</li>
+      </ul>
+      <p>We do not use personal information for advertising delivery. We do not carry out automated decision-making that produces legal effects concerning you or similarly significantly affects you.</p>
+    </div>
+    <div class="dsec-body ja">
+      <ul class="lgl-list">
+        <li>お問い合わせへの<wbr>回答のため</li>
+      </ul>
+      <p>当方は、<wbr>個人情報を<wbr>広告配信に<wbr>利用しません。<wbr>また、<wbr>お客様に<wbr>法的効果その他これに<wbr>準ずる重大な影響を<wbr>及ぼす、<wbr>自動化された意思決定を<wbr>行いません。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">4. Provision to third parties</h2>
+    <h2 class="dsec-h ja">4. <wbr>第三者提供</h2>
+    <div class="dsec-body en">
+      <p>We do not provide personal data to any third party without the prior consent of the person concerned, except where permitted or required by law.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p>当方は、<wbr>法令に<wbr>基づく場合を<wbr>除き、<wbr>あらかじめご本人の<wbr>同意を<wbr>得ることなく、<wbr>個人データを<wbr>第三者に<wbr>提供しません。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">5. Entrustment</h2>
+    <h2 class="dsec-h ja">5. 委託</h2>
+    <div class="dsec-body en">
+      <p>We may entrust the handling of personal data, in whole or in part, to contractors to the extent necessary to achieve the purposes of use. In such cases we exercise necessary and appropriate supervision over the contractor.</p>
+      <p>We receive and store enquiry emails using the services of the following companies.</p>
+      <ul class="lgl-list"><li><strong>Google LLC (United States)</strong>Receiving and storing enquiry emails (Gmail)</li><li><strong>GMO Internet, Inc. (Japan)</strong>Receiving and forwarding enquiry emails (Onamae Mail)</li></ul>
+    </div>
+    <div class="dsec-body ja">
+      <p>当方は、<wbr>利用目的の<wbr>達成に<wbr>必要な範囲内において、<wbr>個人データの<wbr>取扱いの<wbr>全部又は<wbr>一部を<wbr>委託することがあります。<wbr>この場合、<wbr>委託先に<wbr>対して<wbr>必要かつ適切な監督を<wbr>行います。</p>
+      <p>お問い合わせの<wbr>メールは、<wbr>次の<wbr>事業者の<wbr>サービスを<wbr>利用して<wbr>受信し、<wbr>保管しています。</p>
+      <ul class="lgl-list"><li><strong>Google LLC（アメリカ合衆国）</strong>お問い合わせの<wbr>メールの<wbr>受信及び保管（Gmail）</li><li><strong>GMOインターネット株式会社（日本）</strong>お問い合わせの<wbr>メールの<wbr>受信及び転送（お名前メール）</li></ul>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">6. Provision to third parties in foreign countries</h2>
+    <h2 class="dsec-h ja">6. 外国にある第三者への<wbr>提供</h2>
+    <div class="dsec-body en">
+      <p>Enquiry emails are stored with an email service run by Google LLC, which is established in the United States of America. We provide personal data to Google LLC on the basis of your consent. Please read the following before you send an enquiry. By sending the email, you consent to its provision to Google LLC.</p>
+      <ul class="lgl-list"><li><strong>Country</strong>United States of America</li><li><strong>System for the protection of personal information in that country</strong>There is no comprehensive federal law on the protection of personal information. Protection is provided by federal laws for particular sectors and by state laws. See the <a href="https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/" target="_blank" rel="noopener">survey by the Personal Information Protection Commission of Japan (in Japanese)</a>.</li><li><strong>Measures taken by Google LLC</strong>In its <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener">Privacy Policy</a>, Google LLC sets out the information it collects and its purposes, that it asks for consent before using information for other purposes, that it encrypts communications and limits who can access information, how people can review, update, export and delete their information, and that it cooperates with regulators. We found no statement there that Google LLC itself undertakes to keep personal data accurate and up to date.</li></ul>
+    </div>
+    <div class="dsec-body ja">
+      <p>お問い合わせの<wbr>メールは、<wbr>アメリカ合衆国に<wbr>所在する Google LLC&nbsp;の<wbr>メールサービスで<wbr>保管します。<wbr>当方は、<wbr>お客様の<wbr>同意に<wbr>基づいて、<wbr>個人データを<wbr>同社に<wbr>提供します。<wbr>お問い合わせの<wbr>メールをお送りになる前に、<wbr>次の<wbr>事項をご確認ください。<wbr>メールをお送りいただいた場合、<wbr>同社への<wbr>提供に<wbr>同意いただいたものとします。</p>
+      <ul class="lgl-list"><li><strong>国の<wbr>名称</strong>アメリカ合衆国</li><li><strong>同国の<wbr>個人情報の<wbr>保護に<wbr>関する制度</strong>個人情報の<wbr>保護に<wbr>関する包括的な連邦法はなく、<wbr>分野ごとの<wbr>連邦法と、<wbr>州の<wbr>法律によって<wbr>保護されています。<wbr>詳しくは、<a href="https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/" target="_blank" rel="noopener">個人情報保護委員会の<wbr>調査</a>をご覧ください。</li><li><strong>Google LLC&nbsp;が<wbr>講じている措置</strong>同社は、<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">プライバシーポリシー</a>で、<wbr>収集する情報と<wbr>利用目的、<wbr>目的の<wbr>外で<wbr>利用する前に<wbr>同意を<wbr>求めること、<wbr>通信の<wbr>暗号化と、<wbr>情報に<wbr>触れられる者の<wbr>限定、<wbr>本人が<wbr>情報を<wbr>確認し、<wbr>更新し、<wbr>書き出し、<wbr>削除する方法、<wbr>並びに<wbr>規制当局に<wbr>協力することを<wbr>公表しています。<wbr>同社が<wbr>自ら個人データを<wbr>正確かつ最新の<wbr>内容に<wbr>保つことについての<wbr>記載は、<wbr>確認できませんでした。</li></ul>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">7. Security control measures</h2>
+    <h2 class="dsec-h ja">7. 安全管理措置</h2>
+    <div class="dsec-body en">
+      <p>We take necessary and appropriate security control measures for the personal data we handle, including the following.</p>
+      <ul class="lgl-list"><li><strong>Organisational measures</strong>Access to personal data is limited to those for whom it is necessary in the course of business.</li><li><strong>Technical measures</strong>We restrict access to the account in which enquiry emails are stored.</li><li><strong>Understanding of the external environment</strong>Because enquiry emails are stored with a service run by a company in the United States of America, we take security control measures with an understanding of that country&rsquo;s system for the protection of personal information (Article 6).</li></ul>
+    </div>
+    <div class="dsec-body ja">
+      <p>当方は、<wbr>取り扱う個人データについて、<wbr>以下を<wbr>含む必要かつ適切な安全管理措置を<wbr>講じます。</p>
+      <ul class="lgl-list"><li><strong>組織的安全管理措置</strong>個人データへの<wbr>アクセス権限を、<wbr>業務上必要な者に<wbr>限定しています。</li><li><strong>技術的安全管理措置</strong>お問い合わせの<wbr>メールを<wbr>保管するアカウントへの<wbr>アクセスを<wbr>制限しています。</li><li><strong>外的環境の<wbr>把握</strong>お問い合わせの<wbr>メールを<wbr>アメリカ合衆国の<wbr>事業者の<wbr>サービスで<wbr>保管するため、<wbr>同国の<wbr>個人情報の<wbr>保護に<wbr>関する制度（第6条）を<wbr>把握したうえで、<wbr>安全管理措置を<wbr>講じています。</li></ul>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">8. Retention period</h2>
+    <h2 class="dsec-h ja">8. 保有期間</h2>
+    <div class="dsec-body en">
+      <p>We retain personal data only for the period necessary to achieve the purposes of use, and delete it without delay once those purposes have been achieved or upon a request for deletion.</p>
+      <p>What you enter in the denroot app, and the app&rsquo;s records, are not sent to us and are stored on your device, for the following periods.</p>
+      <ul class="lgl-list"><li><strong>Deleted once 180 days have passed</strong>Records of the buttons pressed on the screen shown when an app is stopped, of steps started and finished, of locked apps being opened, of locks being removed (including the reason, if you chose one), and of your answers before and after opening an app. These are deleted automatically when you open denroot after 180 days have passed since they were created. If there are many records, the oldest may be deleted earlier. The records include the text of the task and step at that time. They do not include which app was opened.</li><li><strong>Kept without a time limit</strong>Your nickname, tasks (including the type of task, if you chose one), steps, calendar events, lock settings (including the apps you chose), display and other app settings, the Screen Time passcode created by denroot (only if you let denroot keep it), the date you first opened denroot, the number of times you used “Emergency: open now” in the month, and counts of the steps you finished and the times you opened a locked app (by day and in total).</li></ul>
+      <p>If you delete the app, all of these except the Screen Time passcode are deleted from your device. The passcode is stored in the iPhone keychain and may remain on your device after the app is deleted. Except while a lock is on, you can delete the passcode in denroot, on the screen where it is shown. If you back up your iPhone, the information stored on your device, including this passcode, may be included in the backup and carried over when you move to a new iPhone. We cannot see the contents of your backups.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p>当方は、<wbr>利用目的の<wbr>達成に<wbr>必要な期間に<wbr>限り個人データを<wbr>保有し、<wbr>利用目的を<wbr>達成した場合又は<wbr>削除のご請求があった場合は、<wbr>遅滞なく削除します。</p>
+      <p>アプリ「denroot」に<wbr>入力された内容及びアプリの<wbr>記録は、<wbr>当方に<wbr>送信されず、<wbr>お客様の<wbr>端末内に、<wbr>次の<wbr>期間保存されます。</p>
+      <ul class="lgl-list"><li><strong>180日を<wbr>過ぎると<wbr>削除されるもの</strong>アプリが<wbr>止められた時の<wbr>画面で<wbr>押されたボタン、<wbr>ステップを<wbr>始めた時と<wbr>終えた時、<wbr>対象アプリを<wbr>開いた時、<wbr>ロックを<wbr>外した時（理由を<wbr>選ばれた場合は、<wbr>その理由を<wbr>含みます。）、<wbr>並びに<wbr>アプリを<wbr>開く前と<wbr>後の<wbr>気持ちについてのお答えの<wbr>記録。<wbr>作成から<wbr>180日を<wbr>過ぎた後、<wbr>denroot&nbsp;を<wbr>開かれた時に、<wbr>自動的に<wbr>削除されます。<wbr>記録の<wbr>件数が<wbr>多い場合は、<wbr>180日を<wbr>過ぎる前に、<wbr>古いものから<wbr>削除されることがあります。<wbr>記録には、<wbr>その時の<wbr>タスク及びステップの<wbr>文が<wbr>含まれます。<wbr>どのアプリを<wbr>開いたかは、<wbr>含まれません。</li><li><strong>期限を<wbr>設けずに<wbr>保存されるもの</strong>呼び名、<wbr>タスク（種類を<wbr>選ばれた場合は、<wbr>その種類を<wbr>含みます。）、<wbr>ステップ、<wbr>カレンダーの<wbr>予定、<wbr>ロックの<wbr>設定（選ばれた対象アプリを<wbr>含みます。）、<wbr>表示その他の<wbr>アプリの<wbr>設定、<wbr>denroot&nbsp;が<wbr>作成した<wbr>スクリーンタイムパスコードの<wbr>数字（denroot&nbsp;に<wbr>預けられた場合に<wbr>限ります。）、<wbr>denroot&nbsp;を<wbr>初めて<wbr>開かれた日、<wbr>その月に<wbr>「緊急で今すぐ開く」を<wbr>使われた回数、<wbr>並びに<wbr>ステップを<wbr>終えた回数及び対象アプリを<wbr>開いた回数（日ごとの回数と通算の回数）</li></ul>
+      <p>アプリを<wbr>削除された場合、<wbr>スクリーンタイムパスコードの<wbr>数字を<wbr>除き、<wbr>これらはすべて<wbr>端末から<wbr>削除されます。<wbr>この数字は、<wbr>iPhone&nbsp;の<wbr>キーチェーンに<wbr>保存され、<wbr>アプリを<wbr>削除された後も<wbr>端末に<wbr>残ることがあります。<wbr>この数字は、<wbr>ロックの<wbr>間を<wbr>除き、<wbr>アプリの<wbr>中の、<wbr>この数字を<wbr>表示する画面で<wbr>削除できます。<wbr>iPhone&nbsp;の<wbr>バックアップを<wbr>利用されている場合は、<wbr>端末に<wbr>保存された<wbr>これらの<wbr>情報（この数字を<wbr>含みます。）が<wbr>バックアップに<wbr>含まれ、<wbr>機種を<wbr>変更された時に<wbr>新しい iPhone&nbsp;へ<wbr>引き継がれることがあります。<wbr>当方は、<wbr>バックアップの<wbr>内容を<wbr>見ることができません。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">9. Requests for disclosure and other measures</h2>
+    <h2 class="dsec-h ja">9. <wbr>開示等の<wbr>請求</h2>
+    <div class="dsec-body en">
+      <p>A person concerned may request notification of the purpose of use, disclosure, correction, addition, deletion, suspension of use, erasure, or suspension of provision to third parties in respect of the retained personal data concerning that person.</p>
+      <p>Such requests should be made to the contact address in Article 14. We will verify that the request is made by the person concerned, and will respond without delay. <strong>No fee is charged.</strong></p>
+    </div>
+    <div class="dsec-body ja">
+      <p>ご本人は、<wbr>当方が<wbr>保有する当該ご本人に<wbr>関する保有個人データについて、<wbr>利用目的の<wbr>通知、<wbr>開示、<wbr>内容の<wbr>訂正・追加・削除、<wbr>利用の<wbr>停止・消去、<wbr>第三者への<wbr>提供の<wbr>停止を<wbr>請求することができます。</p>
+      <p>ご請求は、<wbr>第14条の<wbr>連絡先までお申し出ください。<wbr>ご本人であることを<wbr>確認のうえ、<wbr>遅滞なく対応します。<wbr><strong>手数料は<wbr>無料です。</strong></p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">10. Cookies and local storage</h2>
+    <h2 class="dsec-h ja">10. <wbr>Cookie <wbr>及びローカルストレージ</h2>
+    <div class="dsec-body en">
+      <p><strong>(1) Advertising and tracking</strong><br>
+      This website uses no cookies for advertising, behavioural targeting, or third-party tracking. It loads no third-party fonts, analytics, or tracking scripts.</p>
+
+      <p><strong>(2) Display language</strong><br>
+      If you select a display language, that choice is stored in your browser&rsquo;s local storage so the site can show the same language on your next visit. This is not transmitted to our servers.</p>
+
+      <p><strong>(3) Delivery of the website</strong><br>
+      This website is delivered from GitHub Pages, run by GitHub, Inc. (United States). GitHub logs and stores the IP addresses of visitors for security purposes (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener">GitHub&rsquo;s explanation</a>). We do not receive this record.</p>
+
+      <p>The storage described in (2) is strictly necessary to provide a function you have explicitly requested &mdash; switching the language. We do not store anything on your device for advertising or tracking.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p><strong>(1) <wbr>広告・追跡について</strong><br>
+      <wbr>本ウェブサイトは、<wbr>広告、<wbr>行動ターゲティング又は<wbr>第三者による追跡を<wbr>目的とした <wbr>Cookie&nbsp;を<wbr>使用しません。<wbr>第三者の<wbr>フォント、<wbr>アクセス解析ツール及び追跡用スクリプトも<wbr>読み込みません。</p>
+
+      <p><strong>(2) <wbr>表示言語</strong><br>
+      ご自身で<wbr>表示言語を<wbr>選択された場合、<wbr>その選択をご利用の<wbr>ブラウザの<wbr>ローカルストレージに<wbr>保存します。<wbr>次回のご訪問時に<wbr>同じ言語で<wbr>表示するためです。<wbr>この情報は<wbr>当方の<wbr>サーバーに<wbr>送信されません。</p>
+
+      <p><strong>(3) ウェブサイトの<wbr>配信</strong><br>
+      本ウェブサイトは、<wbr>GitHub, Inc.（アメリカ合衆国）の GitHub Pages&nbsp;から<wbr>配信しています。<wbr>GitHub&nbsp;は、<wbr>安全のため、<wbr>訪問された方の IP アドレスを<wbr>記録し、<wbr>保存します（<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener">GitHub&nbsp;の<wbr>説明〔英語〕</a>）。<wbr>当方は、<wbr>この記録を<wbr>受け取りません。</p>
+
+      <p>(2)&nbsp;の<wbr>保存は、<wbr>ご本人が<wbr>明示的に<wbr>求められた機能（言語の切替）⁠の<wbr>提供に<wbr>厳密に<wbr>必要なものです。<wbr>当方は、<wbr>広告又は<wbr>追跡を<wbr>目的として、<wbr>ご利用の<wbr>端末に<wbr>情報を<wbr>保存することはありません。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">11. Persons under 16</h2>
+    <h2 class="dsec-h ja">11. <wbr>16歳未満の<wbr>方</h2>
+    <div class="dsec-body en">
+      <p>Persons under 16 must obtain the consent of a person with parental authority before sending us personal information. If we become aware that we hold the personal data of a person under 16 without such consent, we will delete it without delay.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p>16歳未満の<wbr>方は、<wbr>当方に<wbr>個人情報をお送りになる前に、<wbr>親権者の<wbr>同意を<wbr>得てください。<wbr>親権者の<wbr>同意なく16歳未満の<wbr>方の<wbr>個人データを<wbr>保有していることが<wbr>判明した場合、<wbr>当方は<wbr>遅滞なくこれを<wbr>削除します。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">12. Residents of the EU/EEA and the United Kingdom</h2>
+    <h2 class="dsec-h ja">12. <wbr>EU/EEA及び英国の<wbr>居住者の<wbr>方</h2>
+    <div class="dsec-body en">
+      <p>The controller is the business operator set out in Article 1. The legal basis for processing is consent (Article 6(1)(a) GDPR), which may be withdrawn at any time; withdrawal does not affect the lawfulness of processing carried out before withdrawal.</p>
+      <p>Personal data is transferred to Japan, in respect of which the European Commission has adopted an adequacy decision, and to Google LLC in the United States of America, which states that it is certified under the EU&ndash;U.S. Data Privacy Framework, including the UK Extension (<a href="https://policies.google.com/privacy/frameworks?hl=en" target="_blank" rel="noopener">Google&rsquo;s explanation</a>).</p>
+      <p>Data subjects have the right of access, rectification, erasure, restriction of processing, data portability and objection, and the right to lodge a complaint with a supervisory authority.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p>管理者は<wbr>第1条に<wbr>定める事業者です。<wbr>処理の<wbr>法的根拠は<wbr>同意（GDPR第6条1項(a)）⁠であり、<wbr>同意はいつでも<wbr>撤回できます。<wbr>撤回は、<wbr>撤回前に<wbr>行われた処理の<wbr>適法性に<wbr>影響しません。</p>
+      <p>個人データは、<wbr>欧州委員会が<wbr>十分性認定を<wbr>行っている日本、<wbr>及びアメリカ合衆国の Google LLC&nbsp;に<wbr>移転されます。<wbr>同社は、<wbr>EU-U.S. Data Privacy Framework（英国への拡張を含みます。）の<wbr>認定を<wbr>受けていることを<wbr>公表しています（<a href="https://policies.google.com/privacy/frameworks?hl=ja" target="_blank" rel="noopener">Google&nbsp;の<wbr>説明</a>）。</p>
+      <p>データ主体は、<wbr>アクセス、<wbr>訂正、<wbr>消去、<wbr>処理の<wbr>制限、<wbr>データポータビリティ及び異議申立ての<wbr>権利、<wbr>並びに<wbr>監督機関に<wbr>苦情を<wbr>申し立てる権利を<wbr>有します。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">13. Amendments</h2>
+    <h2 class="dsec-h ja">13. <wbr>改定</h2>
+    <div class="dsec-body en">
+      <p>We may amend this Policy as necessary. Any amendment takes effect when the amended Policy is posted on this page. Where an amendment materially affects the handling of personal data already provided to us, we will give notice to the persons concerned.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p>当方は、<wbr>必要に<wbr>応じて<wbr>本ポリシーを<wbr>改定することがあります。<wbr>改定後の<wbr>本ポリシーは、<wbr>本ページに<wbr>掲載した時点から<wbr>効力を<wbr>生じます。<wbr>既にご提供いただいた個人データの<wbr>取扱いに<wbr>重大な影響を<wbr>及ぼす改定を<wbr>行う場合は、<wbr>ご本人に<wbr>通知します。</p>
+    </div>
+  </div>
+
+  <div class="dsec">
+    <h2 class="dsec-h en">14. Contact and complaints</h2>
+    <h2 class="dsec-h ja">14.&nbsp;お問い合わせ・苦情の<wbr>申出先</h2>
+    <div class="dsec-body en">
+      <p>Denroot<br>
+      Email: <a href="mailto:contact@denroot.com">contact@denroot.com</a></p>
+      <p>Complaints may also be made to the Personal Information Protection Commission of Japan (Personal Information Protection Act Helpline: 03-6457-9849).</p>
+      <p>See also our <a href="/disclaimer/">Legal Notice</a>.</p>
+    </div>
+    <div class="dsec-body ja">
+      <p>Denroot<br>
+      <wbr>メール：<a href="mailto:contact@denroot.com">contact@denroot.com</a></p>
+      <p>個人情報保護委員会に<wbr>苦情を<wbr>申し出ることもできます（個人情報保護法相談ダイヤル：03-6457-9849）。</p>
+      <p><a href="/disclaimer/">免責事項</a>&nbsp;もあわせてご確認ください。</p>
+    </div>
+  </div>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <span class="ftr-brand" style="font-size:13px;letter-spacing:normal;display:inline-flex;align-items:center;"><svg class="wm" viewBox="0 0 4146 785" role="img" aria-label="denroot" focusable="false"><path d="M338 -4Q260 -4 197.5 32.5Q135 69 98.5 132.0Q62 195 62 274Q62 353 95.5 415.5Q129 478 187.0 514.5Q245 551 318 551Q377 551 427.0 526.5Q477 502 511 460V730Q511 753 525.5 767.0Q540 781 562 781Q585 781 599.0 767.0Q613 753 613 730V274Q613 195 576.5 132.0Q540 69 478.0 32.5Q416 -4 338 -4ZM338 86Q389 86 429.0 110.5Q469 135 492.0 178.0Q515 221 515 274Q515 328 492.0 370.0Q469 412 429.0 436.5Q389 461 338 461Q288 461 247.5 436.5Q207 412 183.5 370.0Q160 328 160 274Q160 221 183.5 178.0Q207 135 247.5 110.5Q288 86 338 86Z M1050 -4Q967 -4 902.5 31.5Q838 67 801.5 129.5Q765 192 765 273Q765 355 799.5 417.5Q834 480 895.0 515.5Q956 551 1035 551Q1113 551 1169.0 516.5Q1225 482 1254.5 421.5Q1284 361 1284 282Q1284 263 1271.0 250.5Q1258 238 1238 238H835V318H1235L1194 290Q1193 340 1174.0 379.5Q1155 419 1120.0 442.0Q1085 465 1035 465Q978 465 937.5 440.0Q897 415 876.0 371.5Q855 328 855 273Q855 218 880.0 175.0Q905 132 949.0 107.0Q993 82 1050 82Q1081 82 1113.5 93.5Q1146 105 1166 120Q1181 131 1198.5 131.5Q1216 132 1229 121Q1246 106 1247.0 88.0Q1248 70 1231 57Q1197 30 1146.5 13.0Q1096 -4 1050 -4Z M1876 -1Q1854 -1 1839.5 13.5Q1825 28 1825 50V296Q1825 353 1804.0 389.0Q1783 425 1747.5 442.5Q1712 460 1666 460Q1624 460 1590.0 443.0Q1556 426 1536.0 397.5Q1516 369 1516 332H1453Q1453 395 1483.5 444.5Q1514 494 1567.0 523.0Q1620 552 1686 552Q1755 552 1809.5 522.5Q1864 493 1895.5 436.0Q1927 379 1927 296V50Q1927 28 1912.5 13.5Q1898 -1 1876 -1ZM1465 -1Q1443 -1 1428.5 13.5Q1414 28 1414 50V496Q1414 519 1428.5 533.0Q1443 547 1465 547Q1488 547 1502.0 533.0Q1516 519 1516 496V50Q1516 28 1502.0 13.5Q1488 -1 1465 -1Z M2145 342Q2145 402 2174.5 449.5Q2204 497 2254.0 525.0Q2304 553 2364 553Q2424 553 2453.5 533.5Q2483 514 2476 487Q2473 473 2464.5 465.5Q2456 458 2445.0 456.0Q2434 454 2421 457Q2357 470 2306.0 459.0Q2255 448 2225.5 418.0Q2196 388 2196 342ZM2146 0Q2122 0 2109.0 12.5Q2096 25 2096 50V497Q2096 521 2109.0 534.0Q2122 547 2146 547Q2171 547 2183.5 534.5Q2196 522 2196 497V50Q2196 26 2183.5 13.0Q2171 0 2146 0Z M2830 -4Q2749 -4 2687.0 31.5Q2625 67 2589.5 129.5Q2554 192 2554 273Q2554 355 2589.5 417.5Q2625 480 2687.0 515.5Q2749 551 2830 551Q2910 551 2972.0 515.5Q3034 480 3069.5 417.5Q3105 355 3105 273Q3105 192 3070.0 129.5Q3035 67 2973.0 31.5Q2911 -4 2830 -4ZM2830 86Q2882 86 2922.0 110.0Q2962 134 2984.5 176.0Q3007 218 3007 273Q3007 328 2984.5 370.5Q2962 413 2922.0 437.0Q2882 461 2830 461Q2778 461 2738.0 437.0Q2698 413 2675.0 370.5Q2652 328 2652 273Q2652 218 2675.0 176.0Q2698 134 2738.0 110.0Q2778 86 2830 86Z M3505 -4Q3424 -4 3362.0 31.5Q3300 67 3264.5 129.5Q3229 192 3229 273Q3229 355 3264.5 417.5Q3300 480 3362.0 515.5Q3424 551 3505 551Q3585 551 3647.0 515.5Q3709 480 3744.5 417.5Q3780 355 3780 273Q3780 192 3745.0 129.5Q3710 67 3648.0 31.5Q3586 -4 3505 -4ZM3505 86Q3557 86 3597.0 110.0Q3637 134 3659.5 176.0Q3682 218 3682 273Q3682 328 3659.5 370.5Q3637 413 3597.0 437.0Q3557 461 3505 461Q3453 461 3413.0 437.0Q3373 413 3350.0 370.5Q3327 328 3327 273Q3327 218 3350.0 176.0Q3373 134 3413.0 110.0Q3453 86 3505 86Z M4131 0Q4081 0 4041.0 25.5Q4001 51 3978.0 95.0Q3955 139 3955 194V671Q3955 693 3969.0 707.0Q3983 721 4005 721Q4027 721 4041.0 707.0Q4055 693 4055 671V194Q4055 154 4077.0 127.0Q4099 100 4131 100H4165Q4183 100 4195.5 86.0Q4208 72 4208 50Q4208 28 4191.5 14.0Q4175 0 4149 0ZM3909 441Q3888 441 3875.0 453.0Q3862 465 3862 483Q3862 503 3875.0 515.0Q3888 527 3909 527H4140Q4161 527 4174.0 515.0Q4187 503 4187 483Q4187 465 4174.0 453.0Q4161 441 4140 441Z" transform="translate(-62,781) scale(1,-1)" fill="currentColor"/></svg></span>
+    <a href="/disclaimer/" class="ftr-copy en" style="text-decoration:underline;font-family:inherit;font-weight:400;">Legal Notice</a>
+    <a href="/disclaimer/" class="ftr-copy ja" style="text-decoration:underline;font-family:inherit;font-weight:400;">免責事項</a>
+    <span class="ftr-copy en">© 2026 denroot. All rights reserved.</span>
+    <span class="ftr-copy ja">© 2026 denroot. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+function setLang(l, keep) {
+  document.body.className = 'lang-' + l;
+  document.getElementById('btn-en').classList.toggle('on', l === 'en');
+  document.getElementById('btn-ja').classList.toggle('on', l === 'ja');
+  // 利用者が EN と JP のボタンで選んだ言語を、次に開いた時も使う（プライバシーポリシー第10条(2)。LP・お問い合わせと同じ site-lang）
+  if (keep !== false) { try { localStorage.setItem('site-lang', l); } catch(e) {} }
+}
+(function() {
+  try { const s = localStorage.getItem('site-lang'); if (s === 'ja' || s === 'en') { setLang(s, false); return; } } catch(e) {}
+  if (navigator.language && navigator.language.startsWith('ja')) setLang('ja', false);
+})();
+</script>
+</body>
+</html>
